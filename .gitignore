@@ -1,0 +1,5 @@
+.venv/
+.git-local/
+.posit/
+__pycache__/
+*.py[cod]
